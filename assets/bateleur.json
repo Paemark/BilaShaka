@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Bateleur Dirty Hairy Copper Ale – 330ml",
+    "descrip": "Deep amber colour thanks to the addition of special red malt. Gentle biscuit and caramel notes. Fruity and floral character comes from special composition of hops. Medium bitter.\nWith three types of hops – magnum, cascade and chinook, Dirty Hairy Copper Ale is a product of Bateleur Beer, an unfiltered craft beer made in Kenya. It’s a bottle-conditioned beer with no preservatives, no stabilisers, no sugar added.\nBeer Style: Red Ale\nAlcohol: 5% ABV\nBitterness: 25 IBU\nIngredients: 100% natural: natural spring water, malt and hops.\nBronze Medal at the European Beer Challenge 2019",
+    "pics": [
+      {
+        "image": "assets/imgs/dirtyHairy6Pack.jpg"
+      },
+      {
+        "image2": "assets/imgs/dirtyHairy6Pack.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bateleur Dire Straits Golden Pilsner – 330ml",
+    "descrip": "Tasting Notes: Golden color. Crisp and delicate taste with resinous and earthy characteristics. Mildly herby/spicy. Gentle bitterness. Czech Pilsen style with bright golden colour. Crisp and delicate taste with resinous and earthy characteristics. Mildly herby/spicy. Gentle bitterness.\nWith two types of hops – magnum, styrian golding, Dire Straits Golden Lager is a product of Bateleur Beer, an unfiltered craft beer made in Kenya. It’s a bottle-conditioned beer with no preservatives, no stabilisers, no sugar added.\nBeer Style: Czech Pilsner\nAlcohol: 5% ABV\nBitterness: 24 IBU\nIngredients: 100% natural: natural spring water, malt and hops.\nGold Medal at the European Beer Challenge 2019",
+    "pics": [
+      {
+        "image": "assets/imgs/direStraitsGoldenLager.jpg"
+      },
+      {
+        "image2": "assets/imgs/direStraitsGoldenLager6Pack.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bateleur Bila Shaka IPA – 330ml",
+    "descrip": "Tasting Notes: Dark golden colour beer. Pleasant hoppy aroma of tropical fruits, grapefruit and pine. Dry and distinct bitter finish. Heavy on hops with citrus (grapefruit), hints of spice and tropical fruit. Dark golden hue. Strong aroma with Distinct Bitter finish.\nBila Shaka is a classic IPA, with rosy hops on the nose and a satisfying finish. Bila Shaka is a product of Bateleur Beer, an unfiltered craft beer made in Kenya. It’s a bottle-conditioned beer with no preservatives, no stabilisers, no sugar added.\nBeer Style: IPA\nAlcohol: 6.5% ABV\nBitterness: 35 IBU\nIngredients: 100% natural: natural spring water, malt and hops. Alcohol 6% vol.\nBronze Medal at the European Beer Challenge 2019",
+    "pics": [
+      {
+        "image": "assets/imgs/bilaShakaIPA.jpg"
+      },
+      {
+        "image2": "assets/imgs/bilaShakaIPA6Pack.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bateleur Tandala Weissbier – 330ml",
+    "descrip": "Tasting Notes: Deep golden colour and clear appearance. Special strain of yeast gives spicy (clove) and fruity character. Combination of low bitterness, delicate sourness and dry finish makes Tandala highly refreshing.\nTandala is a product of Bateleur Beer, an unfiltered craft wheat beer made in Kenya. It’s a bottle-conditioned beer that is naturally hazy, with a delicious and invigorating yeast bed settled on the bottom of the bottle. This beer contains no preservatives, no stabilisers, no sugar added.\nBeer Style: Wheat Beer\nAlcohol: 5% ABV\nBitterness: 15 IBU\nIngredients: 100% natural: natural spring water, malt, yeast and hops.\nGold Medal at the European Beer Challenge 2019",
+    "pics": [
+      {
+        "image": "assets/imgs/tandalaWeissbier.jpg"
+      },
+      {
+        "image2": "assets/imgs/tandala6Pack.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bateleur Ku De Ta Double IPA",
+    "descrip": "Light orange colour beer, cloudy. Intense aroma of tropical fruits, delicate notes of citrus and pine (dryhoping). Sweet tropical fruits are in the foreground of the taste, followed by quite high bitterness. Full-bodied.\nBeer Style: Double IPA\nAlcohol: 7.5% ABV\nBitterness: 50 IBU\nIngredients: natural spring water, malt, yeast, hops.",
+    "pics": [
+      {
+        "image": "assets/imgs/kudeta.jpg"
+      },
+      {
+        "image2": "assets/imgs/kudeta6Pack.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bateleur Chez Guerrilla Imperial Stout",
+    "descrip": "Black colour beer. Rich, intense aroma of coffee, chocolate with notes of dry fruits, liquorice. Intense roasted, malty flavour combined with subtle fruity accents. Full-bodied, thick, creamy with clearly marked bitterness. Warming character of alcohol after swallowing. Low carbonation.\nBeer Style: Imperial Stout\nAlcohol: 9% ABV\nBitterness: 45 IBU\nIngredients: natural spring water, malt, yeast, oats, hops.",
+    "pics": [
+      {
+        "image": "assets/imgs/ChezGuerrilla.jpg"
+      },
+      {
+        "image2": "assets/imgs/chezGuerrila6Pack.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bateleur Jua Kali Lager",
+    "descrip": "Pale straw colour beer, clear appearance. Delicate citrus and herbal aroma because of addition of Japanese hops. Low bitterness is well balanced with crispy and dry finish. Very refreshing, thirst quenching.\nBeer Style: Lager\nAlcohol: 4.6% ABV\nBitterness: 20 IBU\nIngredients: natural spring water, malt, rice, hops.",
+    "pics": [
+      {
+        "image": "assets/imgs/juaKaliBeer.jpg"
+      },
+      {
+        "image2": "assets/imgs/juaKali6Pack.jpg"
+      }
+    ]
+  }
+]
